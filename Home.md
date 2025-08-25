@@ -16,7 +16,7 @@ From the syllabus:
 
 # Tech Lab Journals
 ## Module 1: Introduction
-> [[Accessing Proxmox]]    
+> Accessing Proxmox    
 >     
 > [[Git Repository Connection]]     
 >    
