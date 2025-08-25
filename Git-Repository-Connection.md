@@ -23,8 +23,4 @@ In this lab we will be connecting our Git Repository to both our Ubuntu and Wind
 > 5. Continue with defaults and install    
 >    
 
-
-
-
-
 ### Step 3: 
