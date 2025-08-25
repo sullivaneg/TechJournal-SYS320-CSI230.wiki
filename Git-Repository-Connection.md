@@ -23,4 +23,25 @@ In this lab we will be connecting our Git Repository to both our Ubuntu and Wind
 > 5. Continue with defaults and install    
 >    
 
-### Step 3: 
+### Step 3: Clone your repository
+> 1. Check your present working directory '''pwd'''    
+>    
+> 2. Navigate to your github in a web browser    
+>    
+> 3. Git Clone    
+>    
+> <img width="948" height="579" alt="image" src="https://github.com/user-attachments/assets/0c479fdb-0e5b-47c3-bf49-37e0da2b8293" />    
+>    
+> 4. cd into githup repo    
+>    
+> <img width="516" height="73" alt="image" src="https://github.com/user-attachments/assets/892c6448-3df2-4e34-ac06-e3be4b92044e" />    
+>    
+
+### Step 4: Make first file
+> 1. Create a new folder and put a file in it    
+>     
+> <img width="545" height="163" alt="image" src="https://github.com/user-attachments/assets/3fbcf73f-b739-4852-83c3-b3b7281fa71e" />    
+> 
+
+
+
