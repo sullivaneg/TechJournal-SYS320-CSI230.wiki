@@ -55,6 +55,9 @@ In this lab we will be connecting our Git Repository to both our Ubuntu and Wind
 > <img width="508" height="279" alt="image" src="https://github.com/user-attachments/assets/86336817-41ff-4fc2-a4c0-69de9f965287" />    
 > 
 
+***
+# Ubuntu
+
 
 
 
