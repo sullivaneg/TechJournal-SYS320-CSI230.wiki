@@ -41,7 +41,22 @@ In this lab we will be connecting our Git Repository to both our Ubuntu and Wind
 > 1. Create a new folder and put a file in it    
 >     
 > <img width="545" height="163" alt="image" src="https://github.com/user-attachments/assets/3fbcf73f-b739-4852-83c3-b3b7281fa71e" />    
+>    
+> <img width="459" height="117" alt="image" src="https://github.com/user-attachments/assets/6852360a-7191-4c31-917d-4b0dbc43642e" />    
+>   
+
+### Step 5: Add, add identity, commit, push
+> 1. git add, git commit, git config    
+>    
+> <img width="598" height="388" alt="image" src="https://github.com/user-attachments/assets/7a77694b-50d9-4585-893d-3e08fad778bd" />    
+>    
+> 2. git push    
+>     
+> <img width="508" height="279" alt="image" src="https://github.com/user-attachments/assets/86336817-41ff-4fc2-a4c0-69de9f965287" />    
 > 
+
+
+
 
 
 
