@@ -22,6 +22,11 @@ From the syllabus:
 >    
 > [[Assignment: Google Remote Desktop Access]]
 
+## Module 2: Powershell Cmdlets and Members
+> [[Powershell Basic Lab 1]]     
+>     
+> [[Process Management 1]]
+
 
 
 ***
