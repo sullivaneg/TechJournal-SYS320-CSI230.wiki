@@ -27,14 +27,26 @@ From the syllabus:
 >     
 > [[Process Management 1]]
 
-
-
-***
-
-# Module Template
-## Module num: Name of Module
-> [[]]   
->
-> [[]]    
+## Module 3: PowerShell Flow Control
+> [[Functions and Event Logs]]
 > 
-> [[]]
+
+## Module 4: PowerShell Access to File Content
+> [[Windows Apache Logs]]
+> 
+> [[Parsing Apache Logs]]
+> 
+
+## Module 5: PowerShell and Web Scraping
+> [[HTML Elements and Web Requests]]
+> 
+> [[Scraping Champlain Classes]]
+> 
+
+## Module 6: Menus and Input Validation
+> [[Local User Management Menu]]
+> 
+> [[Turn to Menu]]
+> 
+
+
