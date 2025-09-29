@@ -41,6 +41,35 @@ Create basic PowerShell commands to perform tasks
     
 <img width="553" height="452" alt="image" src="https://github.com/user-attachments/assets/6531211e-d572-4894-b6e4-2a81621f1369" />      
     
+***
+## Deliverable 4: 
+Write a PowerShell script that 
+     a) If an instance of it is not running already, it starts Google Chrome web browser and directs it Champlain.edu
+     b) If an instance is already running, stops it
+
+### Start a new instance of a process --- Source: [Start-Process](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/start-process?view=powershell-7.5)     
+    
+<img width="632" height="403" alt="image" src="https://github.com/user-attachments/assets/44995091-6209-47f4-9fee-7f64f532a355" />    
+   
+
+### -Argument List     
+    
+<img width="616" height="408" alt="image" src="https://github.com/user-attachments/assets/b754e95b-8a88-42b6-a303-1589abed001f" />    
+    
+### Stopping the Process if it exists -- Source: [Stop-Process](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/stop-process?view=powershell-7.5)     
+    
+<img width="613" height="347" alt="image" src="https://github.com/user-attachments/assets/e9ec82a4-8607-4cfb-ab0f-4fedbe919ca0" />
+    
+### Id is default but we're going to go by ProcessName
+    
+<img width="592" height="271" alt="image" src="https://github.com/user-attachments/assets/eeaa15d9-711e-47c3-a066-c7d90190c9a9" />
+    
+### My Script:     
+
+<img width="956" height="531" alt="image" src="https://github.com/user-attachments/assets/d9f8360d-3557-44b5-9478-dee453db1e90" />
+
+
+
 
 
  
