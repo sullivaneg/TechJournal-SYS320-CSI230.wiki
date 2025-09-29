@@ -39,7 +39,12 @@ Create basic PowerShell commands to perform tasks
 
 ### Save to a CSV file -- Source: [Export-Csv](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/export-csv?view=powershell-7.5)     
     
-<img width="553" height="452" alt="image" src="https://github.com/user-attachments/assets/6531211e-d572-4894-b6e4-2a81621f1369" />      
+<img width="553" height="452" alt="image" src="https://github.com/user-attachments/assets/6531211e-d572-4894-b6e4-2a81621f1369" />     
+
+### My Script:    
+
+<img width="548" height="364" alt="image" src="https://github.com/user-attachments/assets/579d7969-4363-469b-bf3c-304e40f56ae4" />
+ 
     
 ***
 ## Deliverable 4: 
