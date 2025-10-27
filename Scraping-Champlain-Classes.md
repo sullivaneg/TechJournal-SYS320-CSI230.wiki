@@ -8,11 +8,13 @@ Scrape a College class html file with tables in it.
 > Inspected the file to see what the HTML looked like
 
 ## Step 1
-Write a PowerShell function that Scrapes the table from the web page and saves the content to a custom object.    
+Write a PowerShell function that Scrapes the table from the web page and saves the content to a custom object.     
+
 <img width="729" height="571" alt="image" src="https://github.com/user-attachments/assets/3ba39e08-e20c-43b5-80e9-c2b3018e3c6e" />
 
 ## Step 2
-Call the function from another script file (using dot notation) and print the returned table to make sure it is working. Your results will be similar to this
+Call the function from another script file (using dot notation) and print the returned table to make sure it is working. Your results will be similar to this     
+
 <img width="678" height="598" alt="image" src="https://github.com/user-attachments/assets/cd13f3d5-f3cc-4de8-afa4-c2ad82e5e1dc" />
 
 ## Step 3
