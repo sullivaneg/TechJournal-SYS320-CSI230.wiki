@@ -58,6 +58,9 @@ In this lab we will be connecting our Git Repository to both our Ubuntu and Wind
 ***
 # Ubuntu
 
+## Install Git
+<img width="952" height="442" alt="image" src="https://github.com/user-attachments/assets/b2ec81a4-d4e4-42f3-84cd-32a540468fdd" />
+
 
 
 
