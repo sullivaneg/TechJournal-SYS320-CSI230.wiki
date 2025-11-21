@@ -62,7 +62,12 @@ In this lab we will be connecting our Git Repository to both our Ubuntu and Wind
 <img width="952" height="442" alt="image" src="https://github.com/user-attachments/assets/b2ec81a4-d4e4-42f3-84cd-32a540468fdd" />
 
 
-
+# Authentication Github without password
+### Using SSH
+1. ```ssh-keygen -t rsa -b 4096 -C "emma.sullivan@mymail.champlain.edu"```
+2. Copy the SSH public key ```cat ~/.ssh/id_rsa.pub```
+3. Go to GitHub and add a new SSH key
+4. ```git remote set-url origin git@github.com:sullivaneg/TechJournal-SYS320-CSI230.git```
 
 
 
